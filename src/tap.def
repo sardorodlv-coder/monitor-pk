@@ -1,0 +1,4 @@
+LIBRARY MonitorPKTap1
+EXPORTS
+  DllGetClassObject PRIVATE
+  DllCanUnloadNow PRIVATE
